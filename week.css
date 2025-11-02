@@ -1,0 +1,74 @@
+body{
+    background-color: #030931;
+    margin-left: 5vw;
+    color: white;
+}
+
+main{
+    max-width: 30vw;
+    font-family: "Instrument Sans", system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+}
+
+h1{
+    color: #DCF343;
+}
+
+a{
+    color: #030931;
+    text-decoration: none;
+}
+
+img{
+    max-width: 30vw;
+    margin-top: 2vh;
+}
+
+p{
+    max-width: 30vw;
+    margin-top: 2vh;
+    margin-bottom: 2vh;
+}
+
+.week-knop {
+    background-color: #DCF343;
+    border: none;
+    border-radius: 5px;
+    padding: 10px 25px;
+    margin: 5px;
+    text-decoration: none;
+}
+
+#homepage-knop {
+    padding: 10px 70px;
+}
+
+.week1-row {
+    margin-left: 11vw;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 1vw;
+    flex-wrap: nowrap;
+}
+
+.week1-img {
+    height: 25vh;
+    object-fit: contain;
+    border-radius: 8px;
+    flex-shrink: 1;
+}
+
+.week3-row, .week4-row {
+display: flex;
+justify-content: center;
+align-items: center;
+gap: 1vw;
+flex-wrap: nowrap;
+}
+
+.week3-img, .week4-img {
+height: 25vh;
+object-fit: contain;
+border-radius: 8px;
+}
+

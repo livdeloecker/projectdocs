@@ -1,0 +1,81 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  background: #030931;
+  font-family: "Instrument Sans", system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  color: #ffffff;
+}
+
+.page {
+  max-width: 1180px;
+  margin: 0 auto;
+  padding: 22px 16px 70px;
+}
+
+.topline {
+  font-size: 20px;
+  letter-spacing: 0.04em;
+  margin-bottom: 40px;
+}
+
+h1 {
+  font-size: clamp(4rem, 6vw, 5.1rem);
+  line-height: 1;
+  margin-bottom: 30px;
+}
+
+.subtitel {
+  font-size: 2.1rem;
+  color: #DCF343;
+  margin-bottom: 38px;
+}
+
+.klein-titel {
+  font-size: 1.25rem;
+  margin-bottom: 32px;
+}
+
+.info-rij p {
+  font-size: 1.1rem;
+  margin-bottom: 15px;
+}
+
+.weeks {
+  margin-top: 50px;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 2.7rem 4.3rem;
+  max-width: 850px;
+}
+
+.week-link {
+  font-size: 3.2rem;
+  text-decoration: none;
+  color: #DCF343;
+  transition: transform 0.15s ease-out;
+  display: inline-block;
+}
+
+.week-link:hover,
+.week-link:focus-visible {
+  transform: translateY(-4px);
+}
+
+@media (max-width: 720px) {
+  h1 {
+    font-size: 3.3rem;
+  }
+  .subtitel {
+    font-size: 1.8rem;
+  }
+  .weeks {
+    gap: 1.8rem 2.8rem;
+  }
+  .week-link {
+    font-size: 2.5rem;
+  }
+}
